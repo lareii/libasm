@@ -8,7 +8,7 @@ RM		= rm -rf
 SRC_DIR		= src
 BUILD_DIR	= build
 
-SRCS	= ft_strlen.s
+SRCS	= ft_strlen.s ft_strcpy.s
 OBJS	= $(addprefix $(BUILD_DIR)/,$(SRCS:.s=.o))
 
 all: $(BUILD_DIR) $(NAME)
